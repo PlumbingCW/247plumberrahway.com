@@ -271,3 +271,5 @@ main li{font-size:16px}
 .logo img{display:block;height:50px;width:auto}
 @media(max-width:768px){.logo img{height:38px}}
 .homeimg{aspect-ratio:16/9.2}
+
+.hoods{margin-top:34px}.hoods h3{font-size:20px;margin:0 0 14px}
